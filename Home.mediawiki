@@ -1,3 +1,4 @@
+__NOTOC__
 =Workplan=
 
 CeNo! is an innovative internet censorship resistance tool currently in development. It uses peer-to-peer (p2p) networking for content distribution and storage, relying on strong encryption for privacy and plausible deniability. The focus is on ensuring unfettered access to information from some of the most restrictive countries. The project is based around two key principles:
