@@ -63,8 +63,7 @@ December 2014
 *Transport plugin code clean up: Cleaning up the transport plugin code for final evaluation.
 
 January 2015
-*Adapt the system to use Freenet Storage medium replacing the <headertabs />
-local storage mechanism
+*Adapt the system to use Freenet Storage medium replacing the local storage mechanism
 *Begin Beta testing of the transport Plugin
 
 February 2015
