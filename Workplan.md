@@ -1,45 +1,8 @@
-__NOTOC__
-=Workplan=
-
-CeNo! is an innovative internet censorship resistance tool currently in development. It uses peer-to-peer (p2p) networking for content distribution and storage, relying on strong encryption for privacy and plausible deniability. The focus is on ensuring unfettered access to information from some of the most restrictive countries. The project is based around two key principles:
-#Storing information inside the censored region so that citizens can retrieve it locally. Cached content needs to be encrypted and distributed between various nodes. Content is delivered using p2p communication
-#Maintaining anonymity for bridge nodes importing information inside the censored region. This is to assure a maximum life span of such nodes as they are bound to be scarce. Additionally, this is to improve the safety of individuals who are helping to bring censored information inside the censored region
-
-==CeNo! Architecture and Infrastructure==
-===Core components===
-#The client should be able to request content without knowing the identity or location of the bridge
-#Anonymity of the bridge node should not be compromised due to serving/inserting the requested content into the network
-#The content should be cached inside the censored area to reduce the number of repeated request to the bridges
-#For this project's development CeNo! intends to provide a means to load cacheable http content
-
-===CeNo! Nodes===
-'''Client Node:''' is responsible for translating between the darknet content and Internet URLs, including:
-#Translating a node's GET request to the uncensored zone
-#Translating a node's request to the CeNo! infrastructure 
-#Proxying responses from the uncensored zone to the CeNo! infrastructure
-
-'''Bridge Node:''' needs to:
-#Receive the request from CeNo! infrastructure. 
-#Retranslate the CeNo! formated request to the original GET request.
-#Fetch the request from free zone.
-#Insert the request in the CeNo! infrastructure under the translated name.
-
-===CeNo! process===
-#Receive the client request and determines if the request is already cached
-#Serve back the cached request
-#Forward the uncached requests to a bridge node
-#Cache the responses received from a bridge node
-
-===CeNo! in FreeNet===
-#FreeNet network with improved resistance against censorship will be used as the underlying p2p caching storage infrastructure
-#The request forwarder will be a FreeNet plugin which uses various available methods in Freenet to deliver the request to a bridge in anonymous way.
-
-==Timeline==
-July 2014
+**July 2014**
 *Researching the possible options for implementation of client and bridge plugins 
 *Review Freenet code
 
-August 2014
+**August 2014**
 *Bridge node program using [[DDeflect/Bundler|Bundler]] inserting in local storage: The initial implementation of bridge node which receives http request, proxy it and cache it in local storage.
 *Comparatively research the similar implementation of translation scheme. Specifically, the python implementation of URL translator will be studied for relevance.
 *Review the current state of the existing transport pluging code.
