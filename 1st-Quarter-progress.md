@@ -2,49 +2,49 @@
 
 CeNo! uses peer-to-peer (p2p) networking for content distribution and storage, relying on strong encryption for privacy and plausible deniability. The focus is on ensuring unfettered access to information from some of the most restrictive countries. The project is based around two key principles:
 
-    * Storing information inside the censored region so that citizens can retrieve it locally. Cached content needs to be encrypted and distributed between various nodes. Content is delivered using p2p communication.
+*Storing information inside the censored region so that citizens can retrieve it locally. Cached content needs to be encrypted and distributed between various nodes. Content is delivered using p2p communication.
 
-    * Maintaining anonymity for bridge nodes importing information inside the censored region. This is to assure a maximum life span of such nodes as they are bound to be scarce. Additionally, this is to improve the safety of individuals who are helping to bring censored information inside the censored region
+*Maintaining anonymity for bridge nodes importing information inside the censored region. This is to assure a maximum life span of such nodes as they are bound to be scarce. Additionally, this is to improve the safety of individuals who are helping to bring censored information inside the censored region
 
 
 ## Assumptions
 
-    * The client should be able to request content without knowing the identity or location of the bridge
+*The client should be able to request content without knowing the identity or location of the bridge
 
-    * Anonymity of the bridge node should not be compromised by serving/inserting requested content into the network
+*Anonymity of the bridge node should not be compromised by serving/inserting requested content into the network
 
-    * The content should be cached inside the censored area to reduce the number of repeated request to the bridges
+*The content should be cached inside the censored area to reduce the number of repeated request to the bridges
 
 
 CeNo allows users running a Freenet node to request http content from a standard Internet URL. The infrastructure performs the following functions:
 
-    * Receive requests from the Client node and determine if they already in cache
+*Receive requests from the Client node and determine if they already in cache
 
-    * Serve the request from cache
+*Serve the request from cache
 
-    * Forward requests not found in cache to a Bridge node
+*Forward requests not found in cache to a Bridge node
 
-    * Cache responses received from a Bridge node
+*Cache responses received from a Bridge node
 
 
 The Client node is responsible for translating between darknet content and Internet URLs.
 
-    * Translate a node's GET request to the uncensored zone
+*Translate a node's GET request to the uncensored zone
 
-    * Translate a node's request to the CeNo! infrastructure
+*Translate a node's request to the CeNo! infrastructure
 
-    * Proxy responses from the uncensored zone to the CeNo! Infrastructure
+*Proxy responses from the uncensored zone to the CeNo! Infrastructure
 
 
 The Bridge node is responsible for communications between Freenet and external websites
 
-    * Receive the request from CeNo!
+*Receive the request from CeNo!
 
-    * Re-translate the CeNo! formatted request to the original GET request
+*Re-translate the CeNo! formatted request to the original GET request
 
-    * Fetch the request from the uncensored zone
+*Fetch the request from the uncensored zone
 
-    * Insert the request into CeNo! infrastructure under the translated name
+*Insert the request into CeNo! infrastructure under the translated name
 
 
 ## Development
