@@ -2,7 +2,7 @@
 
 Censorship, no thank you!
 
-Official site: https://censorship.no
+[Official site](https://censorship.no)
 
 CeNo is innovative censorship circumvention technology based on a p2p distributed caching network.
 
@@ -36,15 +36,14 @@ any individual that desires access to content, such as news, that is censored in
 CeNo is a free (as in freedom) and open source project.  That means that anyone is welcomed to read the
 source code and all design & reference material, to submit code implementing new features or fixes, to
 create new content and documentation, and to distribute the software (with or without your changes) under
-the GPL v3 license (https://www.gnu.org/licenses/gpl.html).
+the [GPL v3 license](https://www.gnu.org/licenses/gpl.html).
 
-The project is hosted on Github at https://github.com/equalitie/ceno where contributions in the form of
-pull requests (https://help.github.com/articles/using-pull-requests/) and issue reports/discussion
-(https://github.com/equalitie/ceno/issues) are more than welcome!
+The project is [hosted on Github](https://github.com/equalitie/ceno) where contributions in the form of
+[pull requests](https://help.github.com/articles/using-pull-requests/) and [issue reports/discussion](https://github.com/equalitie/ceno/issues) are more than welcome!
 
 CeNo also has a public IRC (Internet Relay Chat) room available for you to discuss the project with the
-developers and other eQualit.ie members.  The channel is `#ceno` on the `freenode` network.  A web-based
-IRC client is available at https://webchat.freenode.net/.
+developers and other eQualit.ie members.  The channel is `#ceno` on the `freenode` network.  A [web-based
+IRC client is available](https://webchat.freenode.net/).
 
 ## Reporting problems
 
@@ -60,11 +59,9 @@ give your problem more visibility and open up a space forother users and develop
 and collaborate to find a solution.  Please try to be as clear and specific about your issue as possible.
 Some useful information to include in your report:
 
-    The website/page you were attempting to visit
-
-    Your browser's proxy configuration
-
-    Your client configuration
+1. The website/page you were attempting to visit
+2. Your browser's proxy configuration
+3. Your client configuration
 
 
 Alternatively, you can email reports of your issue to `ceno-info (at) equalit(dot)ie`, replacing (at)
