@@ -1,6 +1,3 @@
-
-# Introduction
-
 ## What is CeNo
 
 Censorship, no thank you!
