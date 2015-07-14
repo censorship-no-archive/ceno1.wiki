@@ -8,22 +8,21 @@ TODO
 
 ### Build the Client
 
-The CeNo client must currently be built from its source. To do this, you must
+The CENO client must currently be built from its source. To do this, you must
 have the most recent version of Google's Golang compiler installed on your.
 See the [official site](https://golang.org/doc/install) for instructions.
 
 The following commands will build and run the client.
-Note: <path-to-ceno> must be replaced with the path to where you installed CeNo
-
+Note: <path-to-ceno> must be replaced with the path to where you installed CENO
 ```
-cd <path-to-ceno>/ceno-node/src/
+cd <path-to-ceno>/ceno-client
 ./build.sh
 ./client
 ```
 
 ### Configure Proxy Settings
 
-Next you must configure your browser or operating system to use CeNo client as
+Next you must configure your browser or operating system to use CENO client as
 an HTTP proxy.  The address/hostname you will want to use is `localhost` and
 the port number is specified in the `PortNumber` field of `ceno-node/config/client.json`, the default being `3090`.
 
@@ -53,7 +52,7 @@ for the client. You can change any setting you like by modifying the value
 between quotation marks on the right side of the colon (:) symbol. The fields
 in the configuration file are as follows.
 
-`PortNumber` is the port the CeNo client server should listen on. It must be of the format `:<number>` where `<number>` is an integer value greater than 1024 and less than 65536.
+`PortNumber` is the port the CENO client server should listen on. It must be of the format `:<number>` where `<number>` is an integer value greater than 1024 and less than 65536.
 
 `CacheServer` is the full address of the Local Cache Server (LCS) responsible for searching for documents in the local and distributed storage mediums. Chances are you may only want to change the port number, after the colon (:).
 
@@ -61,4 +60,4 @@ in the configuration file are as follows.
 
 `ErrorMsg` is the error message that will be displayed on the page that the client will serve you in the case that an attempt at exfiltrating your request fails.
 
-`PleaseWaitPage` is the path to the page that will be served to you while CeNo looks for the documents you have requested.
+`PleaseWaitPage` is the path to the page that will be served to you while CENO looks for the documents you have requested.
