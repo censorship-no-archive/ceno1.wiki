@@ -33,6 +33,14 @@ The Bridge node is responsible for communications between Freenet and external w
 1. Fetch the request from the uncensored zone
 1. Insert the request into CeNo! infrastructure under the translated name
 
+The bridge node also contains an RSS subscription service that makes it possible to subscribe to RSS or Atom feeds and
+automatically insert articles published to those feeds.  This service, referred to as the content inserter, insertion
+plugin, or reader, also produces files desribing the feeds that it follows and the articles it has inserted. The
+Client Node is distributed with these files (and updates them securely from Freenet) to provide users with a page
+presenting all of the feeds and articles that a user can begin browsing directly from CENO right away.  Thanks to this
+service, readers can have direct access to selected content, presented in an approachable way, as soon as they get
+started with CENO.  That means no long wait for new content and a seamless first-time experience with CENO.
+
 ### In Freenet
 
 1. The Freenet network will be used as the underlying p2p caching storage infrastructure
